@@ -3,7 +3,7 @@
   "private": true,
   "license": "AGPL-3.0-only",
   "type": "module",
-  "packageManager": "bun@1.4.4",
+  "packageManager": "bun@1.4.5",
   "scripts": {
     "check": "tsc --noEmit && biome check src/*.ts",
     "test:browser-http": "bun test src/browser_http.test.ts",
@@ -12,7 +12,7 @@
     "test": "bun run test:browser-http"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.8",
+    "@biomejs/biome": "2.6.9",
     "typescript": "7.0.2"
   }
 }
