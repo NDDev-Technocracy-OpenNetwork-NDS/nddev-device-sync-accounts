@@ -23,7 +23,7 @@ jobs:
       rust-components: clippy,rustfmt
       rust-targets: wasm32-unknown-unknown
       bun-version: 1.4.5
-      tools: cargo-nextest@0.9.151,cargo-shear@1.14.0
+      tools: cargo-nextest@0.9.152,cargo-shear@1.14.1
       tool-assets: .github/ci-tools.json
 
   native:
